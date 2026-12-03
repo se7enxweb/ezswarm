@@ -1,6 +1,6 @@
 {
     "name": "novactive/ezswarm",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "description": "Integration with Swarm server to retrieve user accounts",
     "license": "OSL-3",
     "authors": [
@@ -12,5 +12,8 @@
     "require": {
         "ezsystems/ezpublish-legacy-installer": "~2.0",
         "guzzlehttp/guzzle": "~4.2"
+    },
+    "extra": {
+        "exponential": { "status": "approved" }
     }
 }
