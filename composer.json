@@ -2,7 +2,7 @@
     "name": "novactive/ezswarm",
     "type": "ezpublish-legacy-extension",
     "description": "Integration with Swarm server to retrieve user accounts",
-    "license": "OSL-3",
+    "license": "OSL-3.0",
     "authors": [
         {
             "name": "Novactive",
