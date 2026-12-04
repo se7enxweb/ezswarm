@@ -1,7 +1,7 @@
 {
-    "name": "novactive/ezswarm",
+    "name": "se7enxweb/ezswarm",
     "type": "exponential-extension",
-    "description": "Integration with Swarm server to retrieve user accounts",
+    "description": "Retrieves user accounts for Exponential from a Swarm server.",
     "license": "OSL-3",
     "authors": [
         {

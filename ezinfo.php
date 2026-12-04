@@ -11,7 +11,7 @@ class ezswarmInfo
     public static function info()
     {
         return array( 'Name' => "ezswarm",
-                      'Version' => "1.0.1",
+                      'Version' => "1.0.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) Novactive; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",
