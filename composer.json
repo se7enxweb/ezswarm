@@ -2,7 +2,7 @@
     "name": "se7enxweb/ezswarm",
     "type": "exponential-extension",
     "description": "Retrieves user accounts for Exponential from a Swarm server.",
-    "license": "OSL-3",
+    "license": "OSL-3.0",
     "authors": [
         {
             "name": "Novactive",
